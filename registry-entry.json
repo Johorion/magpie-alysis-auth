@@ -1,0 +1,11 @@
+{
+  "package": "magpie-alysis-code",
+  "name": "Alysis Code 免费额度",
+  "providers": [
+    "alysis"
+  ],
+  "summary": {
+    "en": "The free-tier DeepSeek V4.1 Flash, GLM 5.3 Flash, GPT-6 Luna and Claude Haiku of an Alysis Code account, called straight at the upstream gateway with that account's own key — no top-up, no pasted key, no local proxy.",
+    "zh": "Alysis Code 免费账号的 DeepSeek V4.1 Flash、GLM 5.3 Flash、GPT-6 Luna、Claude Haiku，用账号自己的 key 直连上游网关，不充值、不粘 key、不装本地反代。"
+  }
+}
